@@ -20,13 +20,7 @@ DC-bus voltage regulation comparing classical PI control against AI/ML replaceme
 
 *Notes:* `fix_ai_pi.m` and `package_for_submission.m` reference an external dataset path (`Case Study DCbusData.csv (1).xlsx`) and `ai_pi.slx` that are not included in this repository.
 
-### 3. `ev-simulation/`
-Electric vehicle longitudinal / drive-cycle simulation in Simulink.
-- `ev_simulation.slx` — EV Simulink model.
-- `ev_simualtion.m` — vehicle, battery, motor, and transmission parameter definitions (note: contains placeholder `C:\path\to\folder` lines and a stray `ss` at the end of the original script).
-- `EV_Drive_Cycle_Input.xlsx` — drive cycle input table.
-
-### 4. `watertank-control/`
+### 3. `watertank-control/`
 Water-tank level control comparing LQG, LSTM, and TD3 RL-PID controllers.
 - `watertank_comparison_final.slx` — latest combined comparison model (LQG, LSTM, and TD3 RL-PID).
 - `watertank_lstm_control.slx` — standalone LSTM controller model.
@@ -38,5 +32,5 @@ Water-tank level control comparing LQG, LSTM, and TD3 RL-PID controllers.
 
 *Note:* Some Simulink models reference external trained MAT files (`lstmModel.mat`, `WaterTankPIDtd3.mat`) that should be placed on the MATLAB path before running.
 
-### 5. `power-electronics/`
+### 4. `power-electronics/`
 - `poelec.slx` — Simscape Electrical switching circuit model with MOSFET, diode, filters, and PID control.
