@@ -9,7 +9,7 @@
 
 clear figs; clc;
 cfg.mdl     = 'ai_pi';
-cfg.dataXls = 'D:\vit\sem3\AI\Case Study DCbusData.csv (1).xlsx';   % training data
+cfg.dataXls = 'Case Study DCbusData.csv (1).xlsx';   % training data
 cfg.script  = 'fix_ai_pi.m';
 cfg.folder  = 'ai_pi_submission';
 

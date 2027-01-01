@@ -19,13 +19,17 @@
 clear; clc; rng(0);
 
 %% 1) Load and clean the data
-dataFile = 'Case_Study_DCbusData_csv.xlsx';   % put file next to this script
+dataFile = 'Case Study DCbusData.csv (1).xlsx';   % put file next to this script
 T = readtable(dataFile);
 
-T = rmmissing(T);   % drops the first row (Change in Error is NaN there)
+T = rmmissing(T);   % drops any rows with missing values
 
 e  = T.("PIInput");           % readtable strips spaces from headers ->
-de = T.("ChangeInError");     % 'PI Input' becomes 'PIInput', etc.
+if ismember('ChangeInError', T.Properties.VariableNames)
+    de = T.("ChangeInError");
+else
+    de = [0; diff(e)];        % compute delta error if column is not present
+end
 u  = T.("PIOutput");
 
 u_prev        = [u(1); u(1:end-1)];   % u(k-1), first sample repeats itself

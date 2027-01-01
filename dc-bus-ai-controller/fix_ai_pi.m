@@ -22,7 +22,7 @@
 clear; clc; close all;
 
 %% ---------------------- 0. USER CONFIG (EDIT THESE) ----------------------
-cfg.dataFile   = 'D:\vit\sem3\AI\Case Study DCbusData.csv (1).xlsx';  % full path
+cfg.dataFile   = 'Case Study DCbusData.csv (1).xlsx';  % relative path (in same folder)
 cfg.mdl        = 'ai_pi';        % Simulink model name
 cfg.Ts         = 1e-4;           % <-- controller sample time [s]. MUST match
                                  %     the Ts of the model & of the data log!
